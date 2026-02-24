@@ -1,0 +1,14 @@
+fastapi 
+uvicorn 
+jinja2 
+itsdangerous 
+requests
+Aasdfghjkl1
+
+
+
+
+curl -X POST http://8000-1ede110b-e8ac-44ca-a06d-e6be46d98f9e.challenge.ctfplus.cn/login ^
+  -H "Content-Type: application/json" ^
+  -d "{\"username\":\"admin\",\"password\":\"666666\"}" ^
+  -c admin_cookie.txt
